@@ -1,5 +1,8 @@
-from utils import extract_text_from_pdf, clean_text
+from utils import *
 
-raw = extract_text_from_pdf("sample_resume.pdf")
-print("RAW TEXT:\n", raw[:500])
-print("\nCLEANED TEXT:\n", clean_text(raw)[:500])
+resume = extract_text_from_pdf("sample_resume.pdf")
+jd = open("jd.txt", encoding="utf-8").read()
+
+print("Score:", calculate_match_score(clean_text(resume), clean_text(jd)))
+print("Missing keywords:", find_missing_keywords(clean_text(resume), clean_text(jd)))
+print("Skills:", skill_gap(resume, jd))
