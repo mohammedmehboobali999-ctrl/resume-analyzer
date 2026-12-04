@@ -2,3 +2,6 @@ venv/
 sample_resume.pdf.pdf
 sample_resume.pdf
 __pycache__/
+.env
+.streamlit/secrets.toml
+sample_resume.pdf
