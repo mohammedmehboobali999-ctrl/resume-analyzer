@@ -2,7 +2,7 @@
 
 A Streamlit web app that compares a PDF resume against a job description to calculate a match score, identify skill gaps, and generate grounded AI improvement suggestions.
 
-**Live demo:** *(Deploying on Streamlit Community Cloud — link coming next)*
+**Live demo:** https://resume-analyzer-mohammed.streamlit.app/
 
 ![Match Score and Skills](screenshots/score.png)
 
