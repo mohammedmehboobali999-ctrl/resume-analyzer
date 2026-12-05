@@ -10,6 +10,7 @@ st.caption("Compare your resume with a job description and see what is missing."
 with st.sidebar:
     st.header("Inputs")
     resume = st.file_uploader("Upload resume (PDF)", type="pdf")
+    st.caption("Your file is processed in memory and not stored.")
     job_desc = st.text_area("Paste the job description", height=300)
     analyze = st.button("Analyze", type="primary")
 

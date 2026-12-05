@@ -1,13 +1,20 @@
 import os
+import streamlit as st
 from google import genai
 
-# Check aistudio.google.com for the current free model name
-# and change this if it gives a "model not found" error.
 MODEL = "gemini-3.5-flash-lite"
 
 
+def _get_key():
+    try:
+        key = st.secrets["GEMINI_API_KEY"]
+    except Exception:
+        key = os.getenv("GEMINI_API_KEY")
+    return (key or "").strip()
+
+
 def get_ai_suggestions(resume_text, jd_text, missing_skills):
-    api_key = (os.getenv("GEMINI_API_KEY") or "").strip()
+    api_key = _get_key()
     if not api_key:
         return "AI suggestions are off: GEMINI_API_KEY is not set."
 

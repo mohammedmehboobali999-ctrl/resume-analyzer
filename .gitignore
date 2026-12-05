@@ -1,7 +1,20 @@
-venv/ 
-sample_resume.pdf.pdf
-sample_resume.pdf
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
 __pycache__/
+*.py[cod]
+
+# Secrets and local environment variables
 .env
 .streamlit/secrets.toml
-sample_resume.pdf
+
+# Personal resumes, test PDFs, and exported reports
+*.pdf
+resume_report.txt
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
